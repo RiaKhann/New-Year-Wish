@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Thousand Little Wishes | Inam</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div class="sparkles" id="sparkles"></div>
+
+<main class="container">
+
+<!-- SCREEN 1: MAGICAL ENTRANCE -->
+<section id="screen1" class="screen active">
+
+  <div class="moon">🌙</div>
+  <p class="eyebrow">A SPECIAL JOURNEY AWAITS</p>
+
+  <h1>A Thousand<br><span>Little Wishes</span></h1>
+
+  <p class="description">
+    Somewhere between the stars and midnight,
+    I made something just for you.
+  </p>
+
+  <div class="portal">✧</div>
+
+  <button onclick="nextScreen(2)">
+    Enter My Little World ✨
+  </button>
+
+  <p class="tiny">Made with a little love and lots of magic</p>
+
+</section>
+
+
+<!-- SCREEN 2: CHOOSE A STAR -->
+<section id="screen2" class="screen">
+
+  <p class="eyebrow">CHAPTER ONE</p>
+
+  <h1>Choose Your<br><span>Little Star</span></h1>
+
+  <p>Each star holds a little message. Which one calls you?</p>
+
+  <div class="star-options">
+
+    <button class="star-card" onclick="chooseStar(0)">
+      <span>🌟</span>
+      <small>Star of Happiness</small>
+    </button>
+
+    <button class="star-card" onclick="chooseStar(1)">
+      <span>✨</span>
+      <small>Star of Memories</small>
+    </button>
+
+    <button class="star-card" onclick="chooseStar(2)">
+      <span>💫</span>
+      <small>Star of Wishes</small>
+    </button>
+
+  </div>
+
+  <div id="starMessage" class="reveal-card">
+    Your secret message will appear here.
+  </div>
+
+  <button onclick="nextScreen(3)">
+    Continue the Journey →
+  </button>
+
+</section>
+
+
+<!-- SCREEN 3: LITTLE THINGS THAT MATTER -->
+<section id="screen3" class="screen">
+
+  <p class="eyebrow">CHAPTER TWO</p>
+
+  <div class="emoji">💗</div>
+
+  <h1>Little Things<br><span>That Matter</span></h1>
+
+  <div class="memory-card">
+
+    <p>
+      Some things deserve to be said, not just thought.
+    </p>
+
+  </div>
+
+  <p>
+   "Your smile is precious, Inam. Never let the world take that beautiful smile away. ✨"
+  </p>
+
+  <button onclick="nextScreen(4)">
+    Continue → 
+  </button>
+
+</section>
+
+
+<!-- SCREEN 4: MEMORIES -->
+<section id="screen4" class="screen">
+
+  <p class="eyebrow">CHAPTER THREE</p>
+
+  <div class="emoji">📸</div>
+
+  <h1>A Few Little<br><span>Memories</span></h1>
+
+  <p>
+    Every beautiful journey is made of little moments.
+  </p>
+<div class="media-card">
+  <h3>Little Memories deserve a special place. 🎥</h3>
+
+  <iframe
+    src="https://drive.google.com/file/d/1dBG4P65kypl0CkD1gGN7LZLACrR8eL3n/preview"
+    width="100%"
+    height="260"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <h2 class="question">
+    What should the new year bring?
+</h2>
+
+  <div class="choice-list">
+
+    <button onclick="selectWish('A thousand reasons to smile! 🌷')">
+      More happiness 🌷
+    </button>
+
+    <button onclick="selectWish('Beautiful adventures and memories! ✨')">
+      New adventures ✨
+    </button>
+
+    <button onclick="selectWish('Peace, love and endless blessings! 💗')">
+      Peace and blessings 💗
+    </button>
+
+  </div>
+
+  <div id="wishMessage" class="reveal-card"></div>
+
+  <button onclick="nextScreen(5)">
+    Unlock Your Gifts →
+  </button>
+
+</section>
+
+
+<!-- SCREEN 5: MYSTERY GIFTS -->
+<section id="screen5" class="screen">
+
+  <p class="eyebrow">CHAPTER FOUR</p>
+
+  <h1>Three Little<br><span>Surprises</span></h1>
+
+  <p>
+Inam, choose a gift. Each one has something special inside.
+  </p>
+
+  <div class="gift-options">
+
+    <button onclick="openGift(0)">
+      🎁
+      <small>Gift One</small>
+    </button>
+
+    <button onclick="openGift(1)">
+      🎀
+      <small>Gift Two</small>
+    </button>
+
+    <button onclick="openGift(2)">
+      💝
+      <small>Gift Three</small>
+    </button>
+
+  </div>
+
+  <div id="giftMessage" class="reveal-card">
+    Pick a gift to reveal your surprise.
+  </div>
+
+  <button onclick="nextScreen(6)">
+    My Final Surprise →
+  </button>
+
+</section>
+
+
+<!-- SCREEN 6: FINAL LETTER -->
+<section id="screen6" class="screen">
+
+  <p class="eyebrow">ONE LAST THING...</p>
+
+  <div class="emoji">💌</div>
+
+  <h1>To<br><span>Inam</span></h1>
+
+
+<div class="letter">
+
+    <p>
+      Inam, tum mere dost ho aur tum bohat achay ho.
+      Kuch cheezein tum mein aisi thi jo mujhe pehle
+      achi nahi lagti thin, lekin ab tum woh sab nahi
+      karte, aur ab sab bohat behtar hogya ha. 🎀
+    </p>
+
+    <p>
+      Aaj ek naya saal start hone ja raha hai.
+      Is saal ko pichlay saal ki tarah ro kar nahi
+      guzarna. Tumne khush rehna hai, Inam! 🥹✨
+    </p>
+
+    <p>
+      Pichlay saal ki tarah is saal bhi bohat se log
+      tumhari zindagi mein aayenge aur chale jayenge,
+      lekin tumne himmat nahi harni. Hamesha khush
+      rehna aur apne aap ko mazboot rakhna.
+      Mushkil waqt bhi aayega, bure din bhi aayenge,
+      lekin tumne har tarah kay halaat ko face karna hai. 🌸
+    </p>
+
+    <p>
+      Aur haan, Ama Aba tumse bohat pyar karte hain.
+      Ghussa bhi karte honge, daantte bhi honge,
+      lekin unke dil mein tumhare liye bohat mohabbat
+      hai. ❤️ Unki mohabbat ko kabhi mat bhoolna.
+    </p>
+
+    <p>
+      Khud ko kabhi bhi kisi doosray insaan ki wajah
+      se barbaad nahi karna. Tumhari zindagi bohat
+      qeemti hai. Is naye saal ko ek naya start
+      samajh kar apni zindagi ki har cheez behtar
+      karni hai. 🌷
+    </p>
+
+<p>
+      Is saal Allah ko apna sab se acha dost banana.
+      Jab kabhi tumhein lage ke tumhare saath koi
+      nahi, tumhara haal samajhne wala koi nahi,
+      toh Allah ko yaad rakhna. Woh hamesha tumhare
+      saath hai. Bas koshish karna ke apne Rab ko
+      kabhi naraz na karo. 🤍
+    </p>
+
+    <p>
+      Main dua karti hoon ke ye naya saal
+      tumhare liye bohat si khushiyan, kamyabiyan
+      aur sehat wali zindagi lekar aaye. Tumhein
+      woh sab mile jiski tum umeed rakhte ho.
+      Tumhari zindagi se pareshaniyan kam hon aur
+      tumhein woh sukoon naseeb ho jiski tumhein
+      talash hai. 🥹
+    </p>
+
+    <p>
+      Please Inam, is saal khush rehna.
+      Bohat zyada khush. ❤️
+    </p>
+
+    <p>
+      Allah tumhein hamesha apni hifazat mein
+      rakhay. Ameen! 🤲🏻
+    </p>
+
+    <p class="signature">
+      With lots of wishes, ♡
+    </p>
+
+  </div>
+
+  <h2 class="gold-text">
+    Happy New Year 2027! 🎆
+  </h2>
+
+<p>
+    Some people deserve happiness, and I genuinely
+    hope you find yours this year. ❤️
+  </p>
+
+  <button onclick="celebrate()">
+    Make a Wish ✨
+  </button>
+
+  <div id="finalMessage"></div>
+
+</section>
+
+</main>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

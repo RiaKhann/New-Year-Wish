@@ -1,0 +1,339 @@
+import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+  --gold: #e8c77b;
+  --pink: #e9a9bd;
+  --cream: #fff4df;
+  --muted: #b9a9b8;
+  --bg: #090817;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, #3b2b5c 0%, transparent 55%),
+    linear-gradient(145deg, #171126, #292044 55%, #100d20);
+}
+
+.stars,
+.sparkles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(2px 2px at 15% 20%, #fff 50%, transparent),
+    radial-gradient(1px 1px at 75% 15%, #f8dca2 50%, transparent),
+    radial-gradient(2px 2px at 85% 65%, #fff 50%, transparent),
+    radial-gradient(1px 1px at 35% 80%, #fff 50%, transparent),
+    radial-gradient(2px 2px at 55% 45%, #f8dca2 50%, transparent);
+  background-size: 250px 250px;
+animation: twinkle 5s ease-in-out infinite alternate;
+}
+
+.sparkles {
+  opacity: .35;
+  transform: scale(1.5);
+  animation-duration: 8s;
+}
+
+@keyframes twinkle {
+  from { opacity: .25; }
+  to { opacity: .9; }
+}
+
+.container {
+  width: min(100% - 32px, 760px);
+  min-height: 100vh;
+  margin: auto;
+  padding: 45px 0;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen {
+  display: none;
+  width: 100%;
+  text-align: center;
+  animation: appear .8s ease both;
+}
+
+.screen.active {
+  display: block;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.moon {
+  font-size: 58px;
+  margin-bottom: 18px;
+  filter: drop-shadow(0 0 20px #e8c77b88);
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 12px 0;
+}
+
+h2 {
+  font-size: clamp(29px, 6vw, 43px);
+  margin: 10px 0 18px;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.gold-text {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.portal {
+  width: 145px;
+  height: 145px;
+  border: 1px solid #e8c77b88;
+  border-radius: 50%;
+  margin: 35px auto;
+  display: grid;
+  place-items: center;
+  font-size: 60px;
+  box-shadow: 0 0 35px #e8c77b22, inset 0 0 30px #e8c77b12;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  to {
+    box-shadow: 0 0 55px #e8c77b55, inset 0 0 35px #e8c77b33;
+  }
+}
+
+button {
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 13px 27px;
+  margin: 9px 5px;
+  color: #171126;
+  background: linear-gradient(135deg, #f2d99d, #d7ad63);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #e8c77b33;
+}
+
+.star-options,
+.gift-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 30px 0;
+}
+
+.star-card,
+.reveal-card,
+.memory-card,
+.photo-placeholder,
+.letter {
+  border: 1px solid #e8c77b44;
+  background: linear-gradient(145deg, #ffffff0c, #ffffff04);
+  border-radius: 18px;
+  padding: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.star-card {
+  min-width: 90px;
+  font-size: 30px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.star-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.reveal-card {
+  max-width: 520px;
+  margin: 25px auto;
+  color: var(--cream);
+  line-height: 1.8;
+}
+
+.memory-card {
+  max-width: 520px;
+  margin: 25px auto;
+  color: var(--pink);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+.photo-placeholder {
+  max-width: 420px;
+  margin: 25px auto;
+  min-height: 150px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.choice-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.choice-list button {
+  background: transparent;
+  color: #fff3d6 !important;
+  border-color: #e8c77b66;
+}
+
+.choice-list button:hover {
+  background: #e8c77b22;
+}
+
+.gift-options {
+  gap: 12px;
+}
+
+.gift-options button {
+  min-width: 95px;
+  min-height: 95px;
+  background: #ffffff0b;
+  color: var(--cream);
+  border-color: #e8c77b66;
+}
+
+.emoji {
+  display: block;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.letter {
+  max-width: 620px;
+  margin: 25px auto;
+  padding: 28px;
+  text-align: left;
+  color: var(--cream);
+  line-height: 1.9;
+  font-size: 15px;
+  white-space: pre-line;
+}
+
+.signature {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  text-align: right;
+  margin-top: 25px;
+}
+
+.tiny {
+  font-size: 12px;
+  color: #a99bb0;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 0;
+  }
+
+.star-options,
+  .gift-options {
+    gap: 8px;
+  }
+
+  .star-card {
+    min-width: 75px;
+    padding: 18px 12px;
+  }
+
+  .letter {
+    padding: 20px;
+    font-size: 14px;
+  }
+}
+.letter {
+  line-height: 1.4;
+  padding: 20px;
+}
+
+.letter p {
+  margin-top: 0;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.letter p:last-child {
+  margin-bottom: 0;
+}
+/* Make screen text readable */
+.screen {
+    color: #fff3d6;
+}
+
+.screen h1,
+.screen h2,
+.screen h3,
+.screen p,
+.screen .letter,
+.screen .reveal-card {
+    color: #fff3d6 !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+.choice-list button,
+.choice-list button * {
+    color: #fff3d6 !important;
+    text-shadow: 0 2px 8px #000 !important;
+}
+.star-card,
+.star-card small {
+    color: #fff3d6 !important;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+.star-card {
+    background: rgba(5, 5, 20, 0.85) !important;
+    border: 1px solid rgba(232, 199, 118, 0.5) !important;
+}
